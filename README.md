@@ -19,7 +19,7 @@ This project was developed as part of internship mission Phase 2, focusing on:
 
 🌐 Live Demo
 
-(Add deployed link here)
+https://cinestream-lwwl.vercel.app/
 
 ---
 
